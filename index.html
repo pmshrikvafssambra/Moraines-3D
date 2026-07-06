@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>&lt;model-viewer&gt; template</title>
+    <meta charset="utf-8">
+    <meta name="description" content="&lt;model-viewer&gt; template">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link type="text/css" href="./styles.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <!-- <model-viewer> HTML element -->
+    <model-viewer src="Meshy_AI_Horseshoe_Moraine_0706172101_texture.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+      <button class="Hotspot" slot="hotspot-1" data-position="-0.22513028819892913m -0.09604081253492325m 0.8785200767881092m" data-normal="0.3268193439328535m 0.03655507980845329m 0.9443796072403813m" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Terminal Moraine
+          </div>
+      </button><button class="Hotspot" slot="hotspot-2" data-position="-0.09628200060642897m -0.05621054563189998m 0.5294543377394483m" data-normal="-0.24474922508046093m 0.9648262812558641m -0.09595865682935724m" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Medial Moraine</div>
+      </button><button class="Hotspot" slot="hotspot-3" data-position="-0.34029288953570624m -0.091131768804676m 0.6507830942805941m" data-normal="-0.19005370090504548m 0.9779289077703665m -0.08680231632481766m" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Lateral Moraine</div>
+      </button>
+      <div class="progress-bar hide" slot="progress-bar">
+          <div class="update-bar"></div>
+      </div>
+      <button slot="ar-button" id="ar-button">
+          View in your space
+      </button>
+      <div id="ar-prompt">
+          <img src="ar_hand_prompt.png">
+      </div>
+    </model-viewer>  
+    <script src="script.js"></script>
+    <!-- Loads <model-viewer> for browsers: -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.3.1/model-viewer.min.js"></script>
+  </body>
+</html>
